@@ -3,30 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Inside Chester Nez’s Tent</title>
+  <title>Inside Chester Nez’s Tent | Beyond the Battlefield</title>
+  <link rel="stylesheet" href="./exhibit.css">
 </head>
 <body>
   <main>
-    <a href="./index.html">← Return to Camp</a>
+    <nav class="top-nav" aria-label="Exhibit navigation">
+      <a href="./index.html">← Return to Camp</a>
+      <a href="https://sites.google.com/view/beyond-the-battlefield/welcome" target="_top">Exhibit Homepage</a>
+      <a href="#chapters">Skip to Chapters</a>
+    </nav>
     <h1>Inside Chester Nez’s Tent</h1>
-    <p>Select a numbered object or a chapter below. Published chapters open in a new tab.</p>
-    <div class="scene">
-      <img src="nez-tent.png"
-           alt="Nez’s tent with a woven textile, Marine Corps jacket, notebook, and field radio.">
-    </div>
-    <p id="selection" role="status"></p>
-    <ol id="chapters"></ol>
+    <p>Select a numbered item, or choose a chapter from the list below.</p>
+    <figure>
+      <div class="scene">
+        <img src="./assets/revised/nez-tent.webp" alt="A folded Diné-inspired woven textile rests on the trunk at left. A lantern, notebook, radio and headphones sit on the field table. A sage-green Marine utility coat with open patch pockets and a black USMC stencil hangs in the center. A named duffle and a cot with folded blanket are to the right." width="1670" height="942">
+      <a class="marker" style="--x:11%;--y:46%" href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/early-life-and-din%C3%A9-heritage" target="_top" aria-label="1. Woven textile — Early Life and Diné Heritage" title="Woven textile — Early Life and Diné Heritage">1</a>
+      <a class="marker" style="--x:63.2%;--y:26%" href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/joining-the-marine-corps" target="_top" aria-label="2. Duffle bag — Joining the Marine Corps" title="Duffle bag — Joining the Marine Corps">2</a>
+      <a class="marker" style="--x:30%;--y:47%" href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/developing-the-navajo-code" target="_top" aria-label="3. Notebook — Developing the Navajo Code" title="Notebook — Developing the Navajo Code">3</a>
+      <a class="marker" style="--x:34%;--y:23%" href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/code-talking-in-the-pacific" target="_top" aria-label="4. Field radio — Code Talking in the Pacific" title="Field radio — Code Talking in the Pacific">4</a>
+      <a class="marker" style="--x:50%;--y:11.5%" href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/marine-corps-service-and-records" target="_top" aria-label="5. Utility jacket — Marine Corps Service and Records" title="Utility jacket — Marine Corps Service and Records">5</a>
+      <a class="marker" style="--x:20%;--y:29%" href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/life-after-the-war-and-recognition" target="_top" aria-label="6. Lantern — Life After the War and Recognition" title="Lantern — Life After the War and Recognition">6</a>
+      </div>
+      <figcaption>AI-assisted interpretive reconstruction; objects are representative, not verified personal belongings.</figcaption>
+    </figure>
+    <h2 id="chapters" tabindex="-1">Explore Chester Nez’s story</h2>
+    <ol class="chapter-list" aria-label="Chapters in reading order">
+      <li><a href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/early-life-and-din%C3%A9-heritage" target="_top"><span class="number" aria-hidden="true">1</span><span><strong>Early Life and Diné Heritage</strong><small>Woven textile</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/joining-the-marine-corps" target="_top"><span class="number" aria-hidden="true">2</span><span><strong>Joining the Marine Corps</strong><small>Duffle bag</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/developing-the-navajo-code" target="_top"><span class="number" aria-hidden="true">3</span><span><strong>Developing the Navajo Code</strong><small>Notebook</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/code-talking-in-the-pacific" target="_top"><span class="number" aria-hidden="true">4</span><span><strong>Code Talking in the Pacific</strong><small>Field radio</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/marine-corps-service-and-records" target="_top"><span class="number" aria-hidden="true">5</span><span><strong>Marine Corps Service and Records</strong><small>Utility jacket</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="https://sites.google.com/view/beyond-the-battlefield/chester-nez/life-after-the-war-and-recognition" target="_top"><span class="number" aria-hidden="true">6</span><span><strong>Life After the War and Recognition</strong><small>Lantern</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+    </ol>
+    <details><summary>Read a description of the tent</summary><p>A folded Diné-inspired woven textile rests on the trunk at left. A lantern, notebook, radio and headphones sit on the field table. A sage-green Marine utility coat with open patch pockets and a black USMC stencil hangs in the center. A named duffle and a cot with folded blanket are to the right.</p></details>
+    <nav class="bottom-nav" aria-label="Return navigation"><a href="./index.html">← Return to Camp</a></nav>
   </main>
-  <script>
-    const exhibits = [
-      ['Woven textile', 'Early Life and Diné Heritage', 11, 58, 'https://sites.google.com/view/beyond-the-battlefield/chester-nez/early-life-and-din%C3%A9-heritage'],
-      ['Duffle bag', 'Joining the Marine Corps', 63, 47, 'https://sites.google.com/view/beyond-the-battlefield/chester-nez/joining-the-marine-corps'],
-      ['Notebook', 'Developing the Navajo Code', 30, 40, 'https://sites.google.com/view/beyond-the-battlefield/chester-nez/developing-the-navajo-code'],
-      ['Field radio', 'Code Talking in the Pacific', 37, 34, 'https://sites.google.com/view/beyond-the-battlefield/chester-nez/code-talking-in-the-pacific'],
-      ['Utility jacket', 'Marine Corps Service and Records', 49, 36, 'https://sites.google.com/view/beyond-the-battlefield/chester-nez/marine-corps-service-and-records'],
-      ['Lantern', 'Life After the War and Recognition', 25, 32, 'https://sites.google.com/view/beyond-the-battlefield/chester-nez/life-after-the-war-and-recognition']
-    ];
-  </script>
-  <script src="./tent-viewer.js"></script>
 </body>
 </html>

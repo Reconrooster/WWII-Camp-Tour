@@ -3,31 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>WWII Camp Tour</title>
-
-  <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/pannellum@2.5.7/build/pannellum.css">
+  <title>Interactive Camp | Beyond the Battlefield</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.7/build/pannellum.css">
+  <link rel="stylesheet" href="./exhibit.css">
   <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.7/build/pannellum.js"></script>
-
-  <style>
-    body {
-      margin: 0;
-      background: #171b16;
-    }
-
-    #camp {
-      width: 100%;
-      height: 100vh;
-    }
-  </style>
 </head>
 <body>
-  <div id="camp" aria-label="Interactive World War II camp tour"></div>
-
+  <main>
+    <nav class="top-nav" aria-label="Exhibit navigation">
+      <a href="https://sites.google.com/view/beyond-the-battlefield/welcome" target="_top">← Exhibit Homepage</a>
+      <a href="#tents">Skip to Tent List</a>
+    </nav>
+    <h1>Interactive Camp</h1>
+    <p>Explore the camp or choose a veteran’s tent from the list below.</p>
+    <figure>
+      <div id="camp" aria-label="Interactive panoramic view of the interpretive World War II camp">
+        <img class="fallback" src="./assets/revised/camp.webp" alt="Two rows of olive canvas tents stand along a dirt lane. The two nearest tents are Childers on the left and Medicine Crow on the right, followed by Nez on the left and LeBeau on the right." width="1753" height="897">
+      </div>
+      <figcaption>AI-assisted interpretive reconstruction. These four veterans served in different units and theaters; this camp brings their stories together for the exhibit.</figcaption>
+    </figure>
+    <h2 id="tents" tabindex="-1">Choose a veteran’s tent</h2>
+    <ul class="tent-list">
+      <li><a href="./childers-tent.html"><span><strong>Ernest Childers</strong><small>Muscogee (Creek) Nation · U.S. Army</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="./nez-tent.html"><span><strong>Chester Nez</strong><small>Diné (Navajo) · U.S. Marine Corps</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="./medicine-crow-tent.html"><span><strong>Joe Medicine Crow</strong><small>Apsáalooke (Crow) · U.S. Army</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="./lebeau-tent.html"><span><strong>Marcella LeBeau</strong><small>Cheyenne River Sioux Tribe (Lakota) · U.S. Army Nurse Corps</small></span><span class="arrow" aria-hidden="true">→</span></a></li>
+    </ul>
+    <details><summary>Read a description of the camp</summary><p>Two rows of olive canvas tents line a dirt lane in a wooded area. At the near left is Ernest Childers’s tent; Chester Nez’s is the next tent down the left side. Joe Medicine Crow’s tent is at the near right, and Marcella LeBeau’s is the next on the right. The numbered chapter links in each tent also appear in a text list.</p></details>
+  </main>
   <script>
+    // The image and links above also work without Pannellum or JavaScript.
+    if (window.pannellum) {
+      const camp = document.getElementById('camp');
+      const fallback = camp.querySelector('.fallback');
+      try {
+        fallback.remove();
     pannellum.viewer('camp', {
       type: 'equirectangular',
-      panorama: './camp.png',
+      panorama: './assets/revised/camp.webp',
       autoLoad: true,
 
       haov: 100,
@@ -81,6 +94,11 @@
         }
       ]
     });
+
+      } catch (error) {
+        camp.replaceChildren(fallback);
+      }
+    }
   </script>
 </body>
 </html>
